@@ -4,6 +4,8 @@ This repository is the reproducible companion to **A Governance-First Clean-Room
 
 It packages a design-science working paper, executable synthetic demonstration, SQL Server reference objects, governance controls, architecture assets, and publishing metadata.
 
+**Author:** [Muhammad Aftab Shaukat](https://aftabshaukat.me/about.html) · [ORCID](https://orcid.org/0009-0009-0342-9877). See `CITATION.cff` for formal citation; the archived release and working paper are unchanged.
+
 ## What the release proves
 
 Using entirely synthetic, fictional, non-PHI data, the reference implementation demonstrates:
